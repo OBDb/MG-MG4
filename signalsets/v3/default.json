@@ -91,11 +91,11 @@
   ]},
 { "hdr": "7DF", "rax": "7ED", "dbg": true, "cmd": {"22": "B042"}, "freq": 0.25,
   "signals": [
-    {"id": "MG4_HVBAT_VOLTAGE", "path": "Battery", "fmt": { "len": 16, "max": 500, "mul": 0.25, "unit": "volts" }, "name": "HV battery voltage"}
+    {"id": "MG4_HVBAT_VOLTAGE", "path": "Battery", "fmt": { "len": 16, "max": 500, "mul": 0.25, "unit": "volts" }, "name": "HV battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
   ]},
 { "hdr": "7DF", "rax": "7ED", "dbg": true, "cmd": {"22": "B043"}, "freq": 0.25,
   "signals": [
-    {"id": "MG4_HVBAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 250, "mul": 0.025, "add": -1000, "unit": "amps" }, "name": "HV battery current"}
+    {"id": "MG4_HVBAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 250, "mul": 0.025, "add": -1000, "unit": "amps" }, "name": "HV battery current", "suggestedMetric": "tractionBatteryCurrent"}
   ]},
 { "hdr": "7DF", "rax": "7ED", "dbg": true, "cmd": {"22": "B045"}, "freq": 60,
   "signals": [
