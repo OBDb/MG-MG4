@@ -7,5 +7,8 @@ test_cases:
     MG4_HVBAT_SOH: 91.95
   response: 7ED0562B06123EB
 - expected_values:
+    MG4_HVBAT_SOH: 93.8
+  response: 7ED0562B06124A4
+- expected_values:
     MG4_HVBAT_SOH: 94.4
   response: 7ED0562B06124E0

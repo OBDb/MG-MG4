@@ -2,7 +2,7 @@ command_id: 7DF.7ED.22B043
 test_cases:
 - expected_values:
     MG4_HVBAT_CURRENT: 0
-  response: 7ED0562B0439ABC
+  response: 7ED0562B04399BD
 - expected_values:
     MG4_HVBAT_CURRENT: 10
   response: 7ED0562B0439DD0

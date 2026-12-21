@@ -14,6 +14,9 @@ test_cases:
     MG4_AAT: 8
   response: 7ED03414630
 - expected_values:
+    MG4_AAT: 9
+  response: 7ED03414631
+- expected_values:
     MG4_AAT: 11
   response: 7ED03414633
 - expected_values:
