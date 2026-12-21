@@ -20,8 +20,8 @@ test_cases:
     7ED034104FF
     7ED03415BCD
 - expected_values:
-    MG4_SOC: 84.70588
-  response: 7ED03415BD8
+    MG4_SOC: 99.60784
+  response: 7ED03415BFE
 - expected_values:
     MG4_SOC: 24.70588
   response: |-

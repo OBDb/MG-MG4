@@ -70,6 +70,7 @@ unsupported_commands_by_ecu:
   - 7E5.7ED.0101
   - 7E5.7ED.0104
   - 7E5.7ED.0105
+  - 7E5.7ED.010C
   - 7E5.7ED.010D
   - 7E5.7ED.0142
   - 7E5.7ED.0149

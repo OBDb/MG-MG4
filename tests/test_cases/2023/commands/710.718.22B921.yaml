@@ -6,11 +6,6 @@ test_cases:
     718100962B9210078EF
     718210078EF40005048
 - expected_values:
-    MG4_GWM_ODO: 31002
-  response: |-
-    718100962B92100791A
-    7182100791A400050B8
-- expected_values:
     MG4_GWM_ODO: 31009
   response: |-
     718100962B921007921
@@ -30,6 +25,11 @@ test_cases:
   response: |-
     718100962B92100B300
     7182100B2F840005048
+- expected_values:
+    MG4_GWM_ODO: 46344
+  response: |-
+    718100962B92100B508
+    7182100B4EEAAAAAAAA
 - expected_values:
     MG4_GWM_ODO: 58674
   response: |-

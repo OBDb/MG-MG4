@@ -1,6 +1,9 @@
 command_id: 7DF.7ED.22B056
 test_cases:
 - expected_values:
+    MG4_HVBAT_TEMP: 16
+  response: 7ED0562B0567005
+- expected_values:
     MG4_HVBAT_TEMP: 16.5
   response: 7ED0562B0567107
 - expected_values:
