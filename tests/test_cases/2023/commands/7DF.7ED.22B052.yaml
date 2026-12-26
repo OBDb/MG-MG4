@@ -1,0 +1,12 @@
+# Synthetic decoder examples. Vehicle support unverified.
+command_id: 7DF.7ED.22B052
+test_cases:
+- expected_values:
+    MG4_BMS_RELAY_P: 0
+  response: 7ED0462B05200
+- expected_values:
+    MG4_BMS_RELAY_P: 1
+  response: 7ED0462B05201
+- expected_values:
+    MG4_BMS_RELAY_P: 254
+  response: 7ED0462B052FE

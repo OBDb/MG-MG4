@@ -105,13 +105,37 @@
   "signals": [
     {"id": "MG4_HVBAT_RAW_SOC", "path": "Battery.Internal", "fmt": { "len": 16, "max": 100, "mul": 0.1, "unit": "percent" }, "name": "HV battery raw charge", "description": "HV battery raw charge"}
   ]},
+{ "hdr": "7DF", "rax": "7ED", "dbg": true, "cmd": {"22": "B047"}, "freq": 180,
+  "signals": [
+    {"id": "MG4_BMS_ERR", "path": "Battery.Internal", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "BMS error code"}
+  ]},
 { "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B048"}, "freq": 1, "dbgfilter": { "from": 2025 },
   "signals": [
     {"id": "MG4_BMS_STATUS", "path": "Battery.Internal", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "BMS Status"}
   ]},
+{ "hdr": "7DF", "rax": "7ED", "dbg": true, "cmd": {"22": "B049"}, "freq": 260,
+  "signals": [
+    {"id": "MG4_BMS_RELAY_B", "path": "Battery.Internal", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Main relay B, raw state"}
+  ]},
+{ "hdr": "7DF", "rax": "7ED", "dbg": true, "cmd": {"22": "B04A"}, "freq": 260,
+  "signals": [
+    {"id": "MG4_BMS_RELAY_G", "path": "Battery.Internal", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Main relay G, raw state"}
+  ]},
+{ "hdr": "7DF", "rax": "7ED", "dbg": true, "cmd": {"22": "B052"}, "freq": 260,
+  "signals": [
+    {"id": "MG4_BMS_RELAY_P", "path": "Battery.Internal", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Main relay P, raw state"}
+  ]},
 { "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B056"}, "freq": 60, "dbgfilter": { "from": 2025 },
   "signals": [
     {"id": "MG4_HVBAT_TEMP", "path": "Battery", "fmt": { "len": 8, "max": 100, "mul": 0.5, "add": -40, "unit": "celsius" }, "name": "HV battery temperature"}
+  ]},
+{ "hdr": "7DF", "rax": "7ED", "dbg": true, "cmd": {"22": "B058"}, "freq": 180,
+  "signals": [
+    {"id": "MG4_HVBAT_CELL_MAXVOLT", "path": "Battery", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "HV battery cell voltage, maximum"}
+  ]},
+{ "hdr": "7DF", "rax": "7ED", "dbg": true, "cmd": {"22": "B059"}, "freq": 180,
+  "signals": [
+    {"id": "MG4_HVBAT_CELL_MINVOLT", "path": "Battery", "fmt": { "len": 16, "max": 65.535, "div": 1000, "unit": "volts" }, "name": "HV battery cell voltage, minimum"}
   ]},
 { "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B05C"}, "freq": 60, "dbgfilter": { "from": 2025 },
   "signals": [

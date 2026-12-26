@@ -1,0 +1,12 @@
+# Synthetic decoder examples. Vehicle support unverified.
+command_id: 7DF.7ED.22B058
+test_cases:
+- expected_values:
+    MG4_HVBAT_CELL_MAXVOLT: 3.5
+  response: 7ED0562B0580DAC
+- expected_values:
+    MG4_HVBAT_CELL_MAXVOLT: 32.768
+  response: 7ED0562B0588000
+- expected_values:
+    MG4_HVBAT_CELL_MAXVOLT: 65.535
+  response: 7ED0562B058FFFF
